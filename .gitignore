@@ -1,0 +1,11 @@
+.venv/
+backend/.venv/
+backend/.env
+frontend/.venv/
+frontend/node_modules/
+backend/storage/
+backend/backend/storage/
+__pycache__/
+dist/
+.vscode/
+*.log
